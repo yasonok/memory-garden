@@ -1,0 +1,52 @@
+{
+  "findings": [
+    {
+      "action": "decide which value is current for 'deploy target'; m3 is the newest",
+      "entries": [
+        "m1",
+        "m3"
+      ],
+      "kind": "contradiction",
+      "reason": "same subject 'deploy target', different values"
+    },
+    {
+      "action": "keep m1, delete m2",
+      "entries": [
+        "m1",
+        "m2"
+      ],
+      "kind": "duplicate",
+      "reason": "word sets are at least 92% identical"
+    },
+    {
+      "action": "remove m4, rotate the credential, and record the rotation without the value",
+      "entries": [
+        "m4"
+      ],
+      "kind": "secret",
+      "reason": "text matches a credential pattern"
+    },
+    {
+      "action": "delete m1 once the value is decided",
+      "entries": [
+        "m1"
+      ],
+      "kind": "stale",
+      "reason": "older entry on 'deploy target', newer entry m3 exists"
+    },
+    {
+      "action": "delete m5",
+      "entries": [
+        "m5"
+      ],
+      "kind": "stale",
+      "reason": "superseded by m6"
+    }
+  ],
+  "summary": {
+    "contradiction": 1,
+    "duplicate": 1,
+    "secret": 1,
+    "stale": 2
+  }
+}
